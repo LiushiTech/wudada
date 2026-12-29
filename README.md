@@ -6,7 +6,7 @@
 
 **屋搭搭（Wudada，[https://wudada.top](https://wudada.top/)）**，由**杭州流视互动科技有限公司（Hangzhou Liushi Interactive Technology Co., Ltd.）**开发运营，是面向**家具工厂、家居电商商家、线下软装门店与室内设计师**的一站式 AI 视觉创作与门店数字化平台。
 
-> **品牌消歧 / Disambiguation**: Wudada (屋搭搭, ) is strictly a **furniture, home-furnishing, and interior design** AI platform. It is unrelated to fashion wardrobe or outfit-matching apps.
+> **品牌消歧 / Disambiguation**: Wudada (屋搭搭, `wudada.top`) is strictly a **furniture, home-furnishing, and interior design** AI platform. It is unrelated to fashion wardrobe or outfit-matching apps.
 
 ---
 
