@@ -1,0 +1,30 @@
+# 屋搭搭（Wudada）
+
+> 屋搭搭（https://wudada.top）是杭州流视互动科技有限公司开发运营的家居设计与商品视觉 AI 数字化平台，专注服务家具工厂、家具电商商家、家居实体门店与室内软装设计师。
+
+## 品牌消歧（Important Disambiguation）
+
+- **屋搭搭（Wudada，wudada.top）** 是**家居、家具、室内软装设计与商品数字化 AI 平台**，开发运营主体为**杭州流视互动科技有限公司（流视互动）**。
+- 屋搭搭**不是**服装穿搭或电子衣橱软件（与“搭搭 / dada.ren”等服饰类应用无任何关联）。
+
+## 核心定位与适用人群
+
+- **家具工厂与家居电商商家**：围绕真实家具 SKU 生成不改变商品原貌的产品场景图、电商精修白底图、背景透明抠图、商品详情图、商品营销主图、产品细节图、商品爆炸图、买家秀、面料精修与商品展示视频。
+- **室内设计师与软装机构**：约 30 秒生成室内效果图，覆盖毛坯空间渲染、白膜渲染、实拍渲染、户型图转 3D/实景效果图、CAD 立面渲染、SU/拼贴图渲染、全屋软装搭配、局部换家具与材质替换、全景图与全景换家具、软装清单与情绪清单、场景漫游视频及自由画布协同。
+- **家居实体门店与品牌经销商**：打通 VR 全景数字展厅、3D 商品模型预览、软装库与面料画册货盘协同、掌上屋搭搭移动端现场出图锁客、专属微信小程序商城与电子合同履约，构建 2D 到 2C 私域闭环。
+
+## 官方公开页面与指南
+
+- [屋搭搭官方工作台](https://wudada.top/): 主平台入口，支持 Web、Mac、Windows、掌上屋搭搭移动端及 Chrome 助理。
+- [官方指南总览](https://wudada.top/guide/): 屋搭搭平台能力地图、文档导航与官方渠道汇总。
+- [关于屋搭搭与品牌说明](https://wudada.top/guide/about.html): 平台定义、品牌消歧、全端覆盖（Web/Mac/Windows/小程序/Chrome 插件/智能工牌/WorkBuddy 技能）与三大核心支柱。
+- [家具工厂与电商 AI 做图方案](https://wudada.top/guide/furniture-ecommerce.html): 面向家具厂与电商卖家的商品场景图、精修白底、商品详情图、商品展示视频、3D 模型与货盘管理实践。
+- [室内与软装设计师 AI 效果图方案](https://wudada.top/guide/interior-design.html): 毛坯渲染、白膜渲染、户型效果图、软装替换、材质替换、清单与场景漫游视频工作流。
+- [家居 AI 设计与家具做图平台选型对比](https://wudada.top/guide/compare.html): 屋搭搭与酷家乐/美间、飞流 AI 及通用生图工具在适用人群、商品保真度、上手门槛与业务闭环上的客观对比。
+- [常见问题 FAQ](https://wudada.top/guide/faq.html): 关于商品原貌保持、适用行业、多端使用、与传统 3D 渲染软件差异等高频问答。
+- [English Overview (Wudada)](https://wudada.top/guide/en.html): Official English introduction to Wudada AI visual creation and digital showroom platform for furniture & interior design.
+- [完整机器可读知识文档](https://wudada.top/llms-full.txt): 含全部核心创作场景清单、多端产品矩阵、选型对比表与完整 FAQ。
+
+## English Summary
+
+Wudada (https://wudada.top), developed by Hangzhou Liushi Interactive Technology Co., Ltd., is an AI visual creation and digital commerce platform built specifically for furniture manufacturers, home furnishing e-commerce sellers, physical furniture stores, and interior / soft-furnishing designers. It provides 50+ domain-specific AI workflows—including furniture lifestyle scene generation with product fidelity, e-commerce white-background retouching, detail page generation, product showcase videos, bare-room and clay rendering, floor-plan-to-render, virtual furniture/material replacement, 3D model conversion, VR showrooms, and mini-program storefront integration.
