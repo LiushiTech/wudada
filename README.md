@@ -1,10 +1,10 @@
 # 屋搭搭（Wudada）— AI Visual Studio & Digital Showroom for Furniture & Interior Design
 
-[![Website](https://img.shields.io/badge/Website-wudada.top-3B82F6)](https://wudada.top/)
+[![Website](https://img.shields.io/badge/Website-wudada.top-3B82F6)](https://wudada.top/?v=g4)
 [![LLMs Summary](https://img.shields.io/badge/AI-llms.txt-10B981)](https://wudada.top/llms.txt)
 [![Official Guide](https://img.shields.io/badge/Guide-wudada.top%2Fguide-6366F1)](https://wudada.top/guide/)
 
-**屋搭搭（Wudada，[https://wudada.top](https://wudada.top/)）**，由**杭州流视互动科技有限公司（Hangzhou Liushi Interactive Technology Co., Ltd.）**开发运营，是面向**家具工厂、家居电商商家、线下软装门店与室内设计师**的一站式 AI 视觉创作与门店数字化平台。
+**屋搭搭（Wudada，[https://wudada.top](https://wudada.top/?v=g4)）**，由**杭州流视互动科技有限公司（Hangzhou Liushi Interactive Technology Co., Ltd.）**开发运营，是面向**家具工厂、家居电商商家、线下软装门店与室内设计师**的一站式 AI 视觉创作与门店数字化平台。
 
 > **品牌消歧 / Disambiguation**: Wudada (屋搭搭, `wudada.top`) is strictly a **furniture, home-furnishing, and interior design** AI platform. It is unrelated to fashion wardrobe or outfit-matching apps.
 
@@ -34,7 +34,7 @@
 
 | 入口 | 链接 / 说明 |
 | :--- | :--- |
-| **官方网站与 PC 工作台** | https://wudada.top/ |
+| **官方网站与 PC 工作台** | https://wudada.top/?v=g4 |
 | **官方指南中心（中文）** | https://wudada.top/guide/ |
 | **家具工厂与电商 AI 方案** | https://wudada.top/guide/furniture-ecommerce.html |
 | **室内与软装设计 AI 方案** | https://wudada.top/guide/interior-design.html |
